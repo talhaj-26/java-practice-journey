@@ -1,0 +1,7 @@
+﻿# Java / IDE
+*.class
+out/
+bin/
+.idea/
+*.iml
+.DS_Store

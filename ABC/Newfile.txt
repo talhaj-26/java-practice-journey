@@ -1,0 +1,5 @@
+Welcome to java file writer. 
+We are learning java file writer.
+This file is created using FileWriter class. 
+Then we read this file using FileReader class.
+সরাসরি ফাইলে বসিয়ে দিতে পারেন。
